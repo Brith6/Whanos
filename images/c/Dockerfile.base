@@ -1,0 +1,5 @@
+# La version 13.2 est spécifiée dans le sujet.
+FROM gcc:13.2
+
+# Définit le répertoire de travail par défaut à /app.
+WORKDIR /app 
