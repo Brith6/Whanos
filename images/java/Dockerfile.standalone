@@ -1,0 +1,28 @@
+FROM maven:3.9-eclipse-temurin-21 as builder
+
+WORKDIR /app
+
+# Copie le pom.xml.
+COPY app/pom.xml ./
+
+# Télécharge toutes les dépendances définies dans le pom.xml.
+RUN mvn dependency:go-offline
+
+# On copie le reste du code source de l'application.
+COPY app/src ./src
+
+# On compile l'application.
+# -DskipTests accélère le build en ignorant les tests.
+RUN mvn package -DskipTests
+
+# Utilisation d'une image JRE Vs JDK (plus léger et plus sécurisé).
+FROM eclipse-temurin:21-jre
+
+WORKDIR /app
+
+# Copie uniquement le fichier .jar exécutable depuis l'étape de build.
+# Le sujet précise qu'il se trouve dans un sous-dossier "target".
+COPY --from=builder /app/target/app.jar .
+
+# Commande d'exécution spécifiée dans le sujet.
+CMD ["java", "-jar", "app.jar"]
