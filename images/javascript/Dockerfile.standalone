@@ -1,0 +1,22 @@
+FROM node:20.9-alpine as builder
+
+WORKDIR /app
+
+# Copie le package.json et le package-lock.json.
+COPY package*.json ./
+
+# Installe les dépendances. "npm ci" Vs "npm install" (+ rapide et + fiable pour les builds CI/CD).
+RUN npm ci
+
+# Copie le reste des fichiers de l'application.
+COPY . .
+
+FROM node:20.9-alpine
+
+WORKDIR /app
+
+# Copie les node_modules et les fichiers de l'application depuis l'étape précédente.
+COPY --from=builder /app .
+
+# Commande d'exécution spécifiée dans le sujet.
+CMD ["node", "."]
