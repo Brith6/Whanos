@@ -1,0 +1,24 @@
+# On nomme cette étape "builder" pour pouvoir y faire référence plus tard.
+FROM gcc:13.2 as builder
+
+WORKDIR /app
+
+# On copie tout le contenu du dépôt dans l'image.
+COPY . .
+
+# Exécute la commande de compilation spécifiée dans le sujet.
+# Un Makefile doit être présent et produise un exécutable "compiled-app" à la racine du projet.
+RUN make
+
+# Image "from scratch" (image la plus minimale qui soit)
+# Pour un binaire C compilé statiquement.
+FROM scratch
+
+
+WORKDIR /app
+
+# Copie UNIQUEMENT le fichier binaire compilé dans l'étape "builder" vers notre image finale.
+COPY --from=builder /app/compiled-app .
+
+# Commande par défaut pour lancer le conteneur.
+CMD ["./compiled-app"]
