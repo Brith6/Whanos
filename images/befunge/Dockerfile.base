@@ -1,0 +1,18 @@
+# On part d'une base légère.
+FROM debian:bullseye-slim
+
+# Installation des dépendances pour compiler un interpréteur Befunge.
+# Ici, nous allons utiliser 'cfunge' comme exemple.
+RUN apt-get update && apt-get install -y \
+    build-essential \
+    git \
+    && rm -rf /var/lib/apt/lists/*
+
+# On clone et compile l'interpréteur cfunge.
+RUN git clone https://github.com/v taur/cfunge.git /opt/cfunge
+RUN cd /opt/cfunge && make
+
+# On ajoute l'interpréteur au PATH pour qu'il soit directement accessible.
+ENV PATH="/opt/cfunge:${PATH}"
+
+WORKDIR /app

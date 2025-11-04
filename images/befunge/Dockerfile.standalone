@@ -1,0 +1,26 @@
+# --- STAGE 1: Build (Interpreter) ---
+FROM debian:bullseye-slim as builder
+
+RUN apt-get update && apt-get install -y \
+    build-essential \
+    git \
+    && rm -rf /var/lib/apt/lists/*
+
+RUN git clone https://github.com/v taur/cfunge.git /opt/cfunge
+RUN cd /opt/cfunge && make
+
+# --- STAGE 2: Release ---
+# On repart d'une image vierge pour n'avoir que le strict nécessaire.
+FROM debian:bullseye-slim
+
+# On ne copie que l'exécutable de l'interpréteur compilé.
+COPY --from=builder /opt/cfunge/cfunge /usr/local/bin/
+
+WORKDIR /app
+
+# On copie le code source Befunge.
+COPY app/main.bf .
+
+# Le sujet laisse le choix pour l'exécution.
+# On utilise l'interpréteur cfunge pour exécuter le fichier main.bf.
+CMD ["cfunge", "main.bf"]
