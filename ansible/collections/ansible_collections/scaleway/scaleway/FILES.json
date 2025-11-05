@@ -1,0 +1,516 @@
+{
+ "files": [
+  {
+   "name": ".",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "plugins",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "plugins/doc_fragments",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "plugins/doc_fragments/scaleway.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "e6499e5a541295dd801e1b5d292ce13be3b0395dd6b0b79a56b04687e21e79cb",
+   "format": 1
+  },
+  {
+   "name": "plugins/doc_fragments/scaleway_waitable_resource.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "a5a3e0d1cc657d00d90774f145f7a25dd3a7aaf498da0ad0f2e8daaeb0654612",
+   "format": 1
+  },
+  {
+   "name": "plugins/inventory",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "plugins/inventory/scaleway.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "cbcc3a1ad2131d8e5a233a051f97930a26e6f8e2c33f9cd0bddcc9551b98ce74",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/scaleway_secret.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "17d0e60dd8fd45ad232662aaa194c18229f5ff3ec56999c66e27a202e015d101",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/scaleway_vpc_private_network.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "df6c83fdcb69ac017da8a8b8cd53b8ff94cbb0221cb1d71c02c332334cf8be4f",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/scaleway_k8s_cluster.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "6f8a70b182cfe25710077a5f79ae51d7b12c47337f2be6a7cefd5533d6e2ea9c",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/scaleway_k8s_pool.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "da013fca5e11db2bc73045e6561c18d7f07b4c6bc65e908a1629c352f9883166",
+   "format": 1
+  },
+  {
+   "name": "plugins/modules/scaleway_secret_version.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "6579fea02f179eb6f41882dc6e759ad282f2a66cf2f76c9959bda1aa59008220",
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils/scaleway_secret.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "0cd91ccb2c101a2e6fb5c2d680782cdb49a760b29e52de874cc4b938cf21de9b",
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils/model.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "7d00c6a0fa15518311d6394283666079d50715353f76e9e7592d9a7c50632fea",
+   "format": 1
+  },
+  {
+   "name": "plugins/module_utils/scaleway.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "65503998002eae42887e26fb369a79d8e77b4b6f36752f56e98c34cd2d81d3bd",
+   "format": 1
+  },
+  {
+   "name": "plugins/lookup",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "plugins/lookup/scaleway_secret.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "ab5bc25803f0cec6df26b6d124e590d37fb612577b11bebe331d533471d69e52",
+   "format": 1
+  },
+  {
+   "name": "CHANGELOG.rst",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "b1e9b4ecfe9b09983f7e99b3cd5cf1b6ba9e489cd8d0451403e97318af4f7dea",
+   "format": 1
+  },
+  {
+   "name": "README.md",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "e04f9b3da8f83c8906420f5a60fa7d40a4cc701f360ab8fa12e022b1f55f6445",
+   "format": 1
+  },
+  {
+   "name": ".github",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": ".github/workflows",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": ".github/workflows/dependabot.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "bb16ca666128fe93f4821a281f5d0ff7d69f79d0e19c7178844c9d2fe40a508c",
+   "format": 1
+  },
+  {
+   "name": ".github/workflows/release.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "5e60a5959d0f358526bc9f80400b7403bdd2bf8304e43ec0787ff1b888c000bb",
+   "format": 1
+  },
+  {
+   "name": ".github/workflows/ansible-test-units.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "b159edb06a7d8e4c9476f5d3ee98429de395ce7cd02580e1609d402a6ff70c73",
+   "format": 1
+  },
+  {
+   "name": ".github/workflows/integration-nightly.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "a9b2fb947609b9d2763aa2dcdbed2d7cbae166bec1888ea23c2ad9b219b463e8",
+   "format": 1
+  },
+  {
+   "name": ".github/workflows/ansible-test-integration.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "2933fba0f7c77ff28044b3a2de83db20e33a1a6090bc821b7a5f944f6f689269",
+   "format": 1
+  },
+  {
+   "name": ".github/workflows/extra-docs-linting.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "e868740b87a3daec1f79a358914c5e5b6d21ad3b065767b5954ac746b849c9ed",
+   "format": 1
+  },
+  {
+   "name": ".github/workflows/ansible-test-sanity.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "1d8e414ebf396eb6faac56185833e78bb3dc2f587f7d7fb792d950a82781e654",
+   "format": 1
+  },
+  {
+   "name": ".github/workflows/ansible-lint.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "33976a6ead81a477f03647aa59699085d7dc32b894d4cf84549661f5f59ee5cf",
+   "format": 1
+  },
+  {
+   "name": ".github/CODEOWNERS",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "e52e87f73ce606462b78ff73dc5608c6efd3e68994db4b7b2e7c212e61add475",
+   "format": 1
+  },
+  {
+   "name": "requirements-scaleway.txt",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "bb344b79b8a02e95d387097c2e6a9d695c1dfd4d0a8ed467015deb43d405956b",
+   "format": 1
+  },
+  {
+   "name": "tests",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "tests/integration",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "tests/integration/requirements.txt",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "1f5b9dd4ef2601c4074dc627dd49c058aed2d6714de83c7d4fac61d7ae88daca",
+   "format": 1
+  },
+  {
+   "name": "tests/integration/targets",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "tests/integration/targets/scaleway_secret",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "tests/integration/targets/scaleway_secret/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "tests/integration/targets/scaleway_secret/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "d83176fa9aa5cb2414ac354081560a695bea5187601d8c7600b697210a5e7d77",
+   "format": 1
+  },
+  {
+   "name": "tests/integration/targets/.gitkeep",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "4a3e8aecd17a3392ba9a189241e8570e93a6eef3acf3ef747e5504c138eb6071",
+   "format": 1
+  },
+  {
+   "name": "tests/integration/targets/scaleway_vpc_private_network",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "tests/integration/targets/scaleway_vpc_private_network/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "tests/integration/targets/scaleway_vpc_private_network/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "3d672be0e18390b1b9d5e646d56e6669d6bebb14ea2fb317bb3a913d7609bc01",
+   "format": 1
+  },
+  {
+   "name": "tests/integration/targets/scaleway_vpc_private_network/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "tests/integration/targets/scaleway_vpc_private_network/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "e15609e860805bb2d898f5dd065ab8289912c2221d9d244f6f5c9e45f78ccf83",
+   "format": 1
+  },
+  {
+   "name": "tests/integration/targets/scaleway_registry_namespace",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "tests/integration/targets/scaleway_registry_namespace/tasks",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "tests/integration/targets/scaleway_registry_namespace/tasks/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "e281271c2bfd3af29768adf8ada9b2c1cf5498b7c4b18ac000cb29c41e5f3384",
+   "format": 1
+  },
+  {
+   "name": "tests/integration/targets/scaleway_registry_namespace/defaults",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "tests/integration/targets/scaleway_registry_namespace/defaults/main.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "af69a47e5950f84d8e9e5de190f5d81c9e6afc6829ade7efbfaba17b04d41838",
+   "format": 1
+  },
+  {
+   "name": "tests/integration/targets/scaleway_registry_namespace/aliases",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "format": 1
+  },
+  {
+   "name": "tests/integration/integration_config.yml.template",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "85fbc5e87b3b44eb4463cea9971702961924a3a830f2773284d797318b1ac96d",
+   "format": 1
+  },
+  {
+   "name": "tests/integration/.gitignore",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "a44c70c2a44a16c72f58b194b29b58cefce72ef14506981f0b9319a9b5fbe784",
+   "format": 1
+  },
+  {
+   "name": "tests/unit",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "tests/unit/plugins",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "tests/unit/plugins/test_scaleway_secret.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "07f0099c3f09d549b430ef351406f8b7f03b12f3d3c3ba33604c77b3973845d8",
+   "format": 1
+  },
+  {
+   "name": "tests/unit/plugins/conftest.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "1fb6b773a907dad80d90787e79cc3b73148cc4a17c82d99e9118097c0865997e",
+   "format": 1
+  },
+  {
+   "name": "tests/unit/plugins/test_inventory.py",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "accfead5adf40f3aaedf7fa7ef030e8329f6430d95d9801bfb8ece8de37db3fe",
+   "format": 1
+  },
+  {
+   "name": "tests/unit/requirements.txt",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "6eb6a2a1807e98513e06a4a6caed8ea57df0d1e817924fa45a0dc2e4f307a978",
+   "format": 1
+  },
+  {
+   "name": "meta",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "meta/runtime.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "8802fb19d62e9e594b7f2202173a9a8e2cf3957ef813cbdff9f00199f27e5a70",
+   "format": 1
+  },
+  {
+   "name": "meta/execution-environment.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "e2e0e6e65335225df0a80de194327943862b723c2c697d894e47687dabf312b8",
+   "format": 1
+  },
+  {
+   "name": "LICENSE",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+   "format": 1
+  },
+  {
+   "name": "codecov.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "06956c6f3b70710d72d7695765ff3d5a235cc2c0c989e82a700b816749276048",
+   "format": 1
+  },
+  {
+   "name": "docs",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "docs/docsite",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "docs/docsite/links.yml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "56823257f18d313038681007c60e1c2369a1a8be7f5eef560e66f119885ef056",
+   "format": 1
+  },
+  {
+   "name": "changelogs",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "changelogs/fragments",
+   "ftype": "dir",
+   "chksum_type": null,
+   "chksum_sha256": null,
+   "format": 1
+  },
+  {
+   "name": "changelogs/fragments/.keep",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "format": 1
+  },
+  {
+   "name": "changelogs/config.yaml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "569e82f4594d9a0ada7840d040751bfcd99fb052278eaa24585340577707497b",
+   "format": 1
+  },
+  {
+   "name": "changelogs/changelog.yaml",
+   "ftype": "file",
+   "chksum_type": "sha256",
+   "chksum_sha256": "fc1b798e65eab72bc067b29a80e8ba8a0d1433f4fc0f8ed7a9893e2b05f1aa81",
+   "format": 1
+  }
+ ],
+ "format": 1
+}

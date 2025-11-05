@@ -1,0 +1,35 @@
+{
+ "collection_info": {
+  "namespace": "scaleway",
+  "name": "scaleway",
+  "version": "2.7.0",
+  "authors": [
+   "Ansible (https://github.com/ansible)",
+   "Scaleway (https://github.com/scaleway)",
+   "Nathanael Demacon (https://github.com/quantumsheep)"
+  ],
+  "readme": "README.md",
+  "tags": [
+   "scaleway",
+   "cloud",
+   "compute",
+   "instances"
+  ],
+  "description": "Scaleway Ansible Collection.",
+  "license": [],
+  "license_file": "LICENSE",
+  "dependencies": {},
+  "repository": "https://github.com/scaleway/ansible",
+  "documentation": null,
+  "homepage": "https://github.com/scaleway/ansible",
+  "issues": "https://github.com/scaleway/ansible/issues"
+ },
+ "file_manifest_file": {
+  "name": "FILES.json",
+  "ftype": "file",
+  "chksum_type": "sha256",
+  "chksum_sha256": "e5277b84de2e530440ce08534f509b5e899d51bf3d0671c8382a7850625dd3a8",
+  "format": 1
+ },
+ "format": 1
+}
