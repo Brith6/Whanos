@@ -1,0 +1,41 @@
+- name: "Phase 1: Configure Base System on All Servers"
+  hosts: jenkins_server, registry_server
+  become: true
+  roles:
+    - role: common_setup
+
+- name: "Phase 2: Deploy Docker Registry"
+  hosts: registry_server
+  become: true
+  roles:
+    - role: registry
+
+- name: "Phase 3: Configure all servers to trust the registry"
+  hosts: all_servers
+  become: true
+  tasks:
+    - name: Configure insecure registry
+      copy:
+        dest: /etc/docker/daemon.json
+        content: |
+          {
+            "insecure-registries": ["{{ hostvars[groups['registry_server'][0]]['ansible_host'] }}:5000"]
+          }
+      notify: Restart Docker
+
+  handlers:
+    - name: Restart Docker
+      service:
+        name: docker
+        state: restarted
+
+- name: "Phase 4: Deploy Jenkins"
+  hosts: jenkins_server
+  become: true
+  roles:
+    - role: jenkins
+
+- name: "Phase 5: Deploy Kubernetes (K3s) Cluster"
+  hosts: k3s_cluster
+  roles:
+    - role: k3s
