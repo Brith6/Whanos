@@ -1,0 +1,45 @@
+#DÉPLOIEMENT DU NOEUD MASTER
+
+- name: MASTER | Download K3s installation script
+  ansible.builtin.get_url:
+    url: https://get.k3s.io
+    dest: /tmp/install_k3s.sh
+    mode: '0755'
+  when: inventory_hostname in groups['k3s_master']
+
+- name: MASTER | Install K3s server on the master node
+  ansible.builtin.shell: "INSTALL_K3S_EXEC='--tls-san {{ hostvars[inventory_hostname]['ansible_host'] }}' sh /tmp/install_k3s.sh"
+  args:
+    creates: /usr/local/bin/k3s
+  become: true
+  when: inventory_hostname in groups['k3s_master']
+
+- name: MASTER | Wait for K3s service to be ready and create kubeconfig
+  ansible.builtin.wait_for:
+    path: /etc/rancher/k3s/k3s.yaml
+    timeout: 120 # On augmente un peu le timeout, car la première initialisation peut être longue
+  become: true
+  when: inventory_hostname in groups['k3s_master']
+
+- name: MASTER | Get the Kubeconfig file content from the master node
+  ansible.builtin.slurp:
+    src: /etc/rancher/k3s/k3s.yaml
+  register: kubeconfig_b64
+  become: true
+  when: inventory_hostname in groups['k3s_master']
+
+- name: MASTER | Create and adjust local kubeconfig file
+  ansible.builtin.copy:
+    # Le contenu est encodé en base64, on le décode avant de l'écrire
+    content: "{{ kubeconfig_b64['content'] | b64decode | replace('127.0.0.1', hostvars[groups['k3s_master'][0]]['ansible_host']) }}"
+    dest: ./kubeconfig # Crée le fichier dans le dossier ansible/
+  delegate_to: localhost # Cette tâche s'exécute sur notre machine, pas sur le serveur distant
+  when: inventory_hostname in groups['k3s_master']
+
+- name: MASTER | Get the K3s join token
+  ansible.builtin.command: cat /var/lib/rancher/k3s/server/node-token
+  register: k3s_join_token
+  changed_when: false # Cette commande ne modifie jamais le système
+  become: true
+  when: inventory_hostname in groups['k3s_master']
+

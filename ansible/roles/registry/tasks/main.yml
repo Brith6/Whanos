@@ -1,0 +1,13 @@
+- name: Start the Docker Registry container
+  community.docker.docker_container:
+    name: registry
+    image: registry:2
+    state: started
+    restart_policy: always
+    published_ports:
+      - "5000:5000"
+
+- name: Set registry_ip fact for other hosts
+  set_fact:
+    registry_ip: "{{ ansible_host }}"
+  delegate_to: localhost

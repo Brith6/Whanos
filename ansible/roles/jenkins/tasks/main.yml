@@ -1,0 +1,23 @@
+- name: Create a volume for Jenkins data
+  community.docker.docker_volume:
+    name: jenkins_home
+    state: present
+
+- name: Start the Jenkins container
+  community.docker.docker_container:
+    name: jenkins
+    image: jenkins/jenkins:lts-jdk11
+    state: started
+    restart_policy: always
+    published_ports:
+      - "8080:8080"
+      - "50000:50000"
+    volumes:
+      - jenkins_home:/var/jenkins_home
+      # accès à Docker
+      - /var/run/docker.sock:/var/run/docker.sock
+      - /usr/bin/docker:/usr/bin/docker
+      - /opt/whanos-project:/opt/whanos-project:ro
+
+# docker:x:999:
+# srw-rw---- 1 root docker 0 Nov  3 13:10 /var/run/docker.sock
