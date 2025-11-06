@@ -1,15 +1,16 @@
 FROM gcc:13.2 as builder
 
 WORKDIR /app
-
 COPY . .
 
 RUN make
 
-FROM debian:bookworm-slim
+
+FROM debian:bullseye-slim
 
 WORKDIR /app
 
+# copie le binaire compilé
 COPY --from=builder /app/compiled-app .
 
 CMD ["./compiled-app"]
