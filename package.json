@@ -1,0 +1,13 @@
+{
+  "name": "whanos-docs",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:serve": "vitepress preview docs/.vitepress/dist"
+  },
+  "devDependencies": {
+    "vitepress": "^1.0.0"
+  }
+}
