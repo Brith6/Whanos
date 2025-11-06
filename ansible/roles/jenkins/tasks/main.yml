@@ -14,10 +14,12 @@
       - "50000:50000"
     volumes:
       - jenkins_home:/var/jenkins_home
-      # accès à Docker
       - /var/run/docker.sock:/var/run/docker.sock
       - /usr/bin/docker:/usr/bin/docker
       - /opt/whanos-project:/opt/whanos-project:ro
+      - /usr/local/bin/yq:/usr/local/bin/yq:ro
+      - /usr/local/bin/kubectl:/usr/local/bin/kubectl:ro
+      - /usr/libexec/docker/cli-plugins:/usr/libexec/docker/cli-plugins:ro
 
 # docker:x:999:
 # srw-rw---- 1 root docker 0 Nov  3 13:10 /var/run/docker.sock
